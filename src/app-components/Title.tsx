@@ -4,7 +4,7 @@ interface TitleProps {
 
 /*A simple component for the title screen*/
 function Title({ Title }: TitleProps) {
-  return <h1 id="homeTitle">{Title}</h1>;
+  return <h1 id="homeTitle">Test Title</h1>;
 }
 
 export default Title;
